@@ -29,7 +29,38 @@ function scenarioSeed() {
 let policy=null,images=null,running=false,finished=false,lastTime=null,accumulator=0,loadVersion=0,pendingAction=null;
 let decisionSample;
 const controls=['Left','Straight','Right'],pedals=['accelerate','coast','brake'];
-const loadImage=src=>new Promise((resolve,reject)=>{const img=new Image();img.onload=()=>resolve(img);img.onerror=()=>reject(Error(`Cannot load ${src}`));img.src=src;});
+const originalArtwork = 'https://jakesgordon.com/games/racer/images';
+function loadImage(src, timeoutMs) {
+ return new Promise((resolve, reject) => {
+  const img = new Image();
+  const timer = setTimeout(() => {
+   img.onload = img.onerror = null;
+   img.removeAttribute('src');
+   reject(new Error(`Image loading timed out: ${src}`));
+  }, timeoutMs);
+  img.onload = () => { clearTimeout(timer); resolve(img); };
+  img.onerror = () => { clearTimeout(timer); reject(new Error(`Cannot load ${src}`)); };
+  img.src = src;
+ });
+}
+async function loadArtwork() {
+ const sources = [
+  ['assets/local', 1500],
+  [originalArtwork, 4500],
+  ['assets', 4500],
+ ];
+ for (const [directory, timeout] of sources) {
+  try {
+   const [background, sprites] = await Promise.all([
+    loadImage(`${directory}/background.png`, timeout),
+    loadImage(`${directory}/sprites.png`, timeout),
+   ]);
+   return {background, sprites};
+  } catch (error) {
+   if (directory === 'assets') throw error;
+  }
+ }
+}
 function updateDisplay(){
  const m=env.info();$('time').textContent=m.elapsed.toFixed(2);
  $('progress').textContent=`${Math.min(100,m.progress*100).toFixed(1)}%`;
@@ -123,7 +154,6 @@ function frame(now){
 }
 (async()=>{
  try{
-  const [background,sprites]=await Promise.all([loadImage('assets/background.png'),loadImage('assets/sprites.png')]);
-  images={background,sprites};draw();await selectModel();requestAnimationFrame(frame);
+  images=await loadArtwork();draw();await selectModel();requestAnimationFrame(frame);
  }catch(error){$('status').textContent='Unable to start';$('result').textContent=error.message;}
 })();

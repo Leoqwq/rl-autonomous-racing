@@ -54,6 +54,6 @@ Training was tested with Python 3.12 and Node.js 25 on macOS ARM64. Set up the P
 
 ## Attribution and assets
 
-The game code builds on [Jake Gordon's JavaScript Racer](https://github.com/jakesgordon/javascript-racer) under the [upstream MIT license](common/web/assets/UPSTREAM-LICENSE). The PPO training uses [Stable-Baselines3](https://jmlr.org/papers/v22/20-1364.html). The shareable package uses original geometric artwork. Original collision bounds and simulation code determine the reported results.
+The game code builds on [Jake Gordon's JavaScript Racer](https://github.com/jakesgordon/javascript-racer) under the [upstream MIT license](common/web/assets/UPSTREAM-LICENSE). The PPO training uses [Stable-Baselines3](https://jmlr.org/papers/v22/20-1364.html). The browser loads the background and sprite sheet from the original game's site. A local copy in `../local/demo-assets/` takes priority when both files are present. If the original images cannot be loaded, the demo uses the bundled geometric artwork. The selected artwork affects rendering only.
 
 Course handouts, reports and screenshots accompany the separate course submission. This repository contains implementation, models and machine-readable experimental evidence.
