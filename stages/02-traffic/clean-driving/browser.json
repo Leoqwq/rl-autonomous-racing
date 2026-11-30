@@ -1,0 +1,17 @@
+{
+  "seed": 6300001,
+  "elapsed": 116.8,
+  "frames": 7008,
+  "progress": 1.0000865026099925,
+  "offroad": 0,
+  "collisions": 0,
+  "length": 1341000,
+  "maxSpeed": 12000,
+  "completed": true,
+  "position": 116,
+  "playerX": 0.4982866507282851,
+  "speed": 12000,
+  "lastAction": 3,
+  "trafficCollisionSteps": 0,
+  "roadsideCollisionSteps": 0
+}

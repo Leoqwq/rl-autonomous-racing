@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reinforcement Learning for Autonomous Racing · ENGR 501</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css?v=project-name">
+<script src="engine.js?v=guard" defer></script><script src="policy.js" defer></script><script src="guard.js" defer></script><script src="telemetry.js" defer></script><script src="app.js?v=telemetry" defer></script>
+</head>
+<body>
+<main>
+<header class="racer-header"><div><div class="eyebrow">ENGR 501 · NPC CONTROL</div><h1>Reinforcement Learning for Autonomous Racing</h1></div>
+<div class="track-control">
+<label for="track">Track mode</label>
+<select id="track"><option value="empty">No traffic</option><option value="traffic">Traffic (48 vehicles)</option></select>
+<div class="buttons"><button id="start" disabled>Start lap</button><button id="reset" class="secondary" disabled>Reset</button></div>
+</div>
+</header>
+<section class="dashboard" aria-label="Autonomous racing demonstration">
+<div class="stage">
+<div class="stage-bar"><span><i></i> <span id="track-mode">FIXED TRACK · NO TRAFFIC</span></span><span id="status" role="status">Loading model…</span></div>
+<canvas id="race" width="1024" height="768" aria-label="Rear-view racing game controlled by a PPO neural network"></canvas>
+<div class="progress-track" role="progressbar" aria-label="Lap progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="progress-bar"></div></div>
+<div class="stage-bottom"><span>CONTROL AT 10 HZ</span><span class="lap-clock"><strong id="time">0.00</strong> s</span><span id="action">Ready to drive</span></div>
+</div>
+<section class="telemetry" aria-labelledby="telemetry-title">
+  <h2 id="telemetry-title">Live decisions</h2>
+  <div class="telemetry-grid">
+    <div class="telemetry-card">
+      <h3>Executed controls</h3>
+      <div class="driving-controls">
+        <div id="steering-control" class="driving-control"><span class="wheel-icon" aria-hidden="true"><i></i></span><span>Steering</span><strong id="steering-value">—</strong></div>
+        <div id="throttle-control" class="driving-control"><span class="pedal-icon throttle-icon" aria-hidden="true"></span><span>Throttle</span></div>
+        <div id="brake-control" class="driving-control"><span class="pedal-icon brake-icon" aria-hidden="true"></span><span>Brake</span></div>
+        <div id="coast-control" class="driving-control"><span class="coast-icon" aria-hidden="true">≈</span><span>Coast</span></div>
+      </div>
+      <div class="decision-detail">
+        <p><span>Model output</span> <strong id="model-decision">—</strong></p>
+        <p id="pace-row" hidden><span>After pace rule</span> <strong id="pace-decision"></strong></p>
+        <p id="guard-row" hidden><span>After stop check</span> <strong id="guard-decision"></strong></p>
+      </div>
+    </div>
+    <div class="telemetry-card">
+      <h3>Model inputs <span id="observation-time"></span></h3>
+      <div class="input-meter"><span>Speed</span><div class="input-track"><i id="input-speed-bar"></i></div><strong id="input-speed"></strong></div>
+      <div class="input-meter"><span>Road offset</span><div class="input-track offset-track"><i id="input-offset-dot"></i></div><strong id="input-offset"></strong></div>
+      <div class="curvature-label">Road curvature ahead <span>left − / right +</span></div>
+      <div id="curvature-chart" class="curvature-chart"></div>
+      <div id="traffic-inputs" class="traffic-inputs" hidden>
+        <h4>Nearby vehicles <span id="traffic-count"></span></h4>
+        <div class="traffic-key"><span>Slot</span><span>Gap ahead / behind</span><span>Side offset</span><span>Relative speed</span></div>
+        <div id="traffic-observations"></div>
+      </div>
+    </div>
+  </div>
+</section>
+<aside class="session-settings" aria-label="Drive session settings">
+<div class="section-label">DRIVE SESSION</div>
+<div class="session-config"><div>
+<label for="model">Trained model</label>
+<select id="model"><option value="12">Checkpoint 12</option><option value="11">Checkpoint 11</option><option value="13">Checkpoint 13</option></select>
+<p class="caption" id="model-caption">Saved feasibility models · same road preview</p>
+</div>
+<div id="scenario-control" hidden><label for="scenario">Traffic seed</label><input id="scenario" type="number" min="1" max="4294967295" step="1" value="3000001"></div>
+<div class="playback"><label for="rate">Playback</label><select id="rate"><option value="1">1× real time</option><option value="4">4× fast forward</option><option value="20">20× fast forward</option></select></div>
+</div>
+<div class="metrics"><div><span>Lap progress</span><b id="progress">0.0%</b></div><div><span>Speed / maximum</span><b id="speed">0%</b></div><div><span>Off-road time</span><b id="offroad">0.00 s</b></div><div><span id="collision-label">Setback steps</span><b id="collisions">0</b></div></div>
+
+<div id="result" aria-live="polite">The policy chooses a new action every 0.1 simulated seconds.</div>
+</aside>
+</section>
+<section class="notes"><div><h2>What the agent knows</h2><p id="observation-description">Speed, lateral position, and curvature now and ahead. The agent receives numbers, not the picture on screen.</p></div><div><h2>What this demonstrates</h2><p>A saved PPO policy drives from a standing start. Faster playback advances the same physics steps; it does not change lap timing.</p></div></section>
+<footer>Based on Jake Gordon’s <a href="https://github.com/jakesgordon/javascript-racer">JavaScript Racer</a>. Local course prototype · preliminary checkpoints, not a generalization study.</footer>
+</main>
+</body>
+</html>

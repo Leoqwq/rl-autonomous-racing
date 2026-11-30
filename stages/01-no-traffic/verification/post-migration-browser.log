@@ -1,0 +1,57 @@
+
+> engr501-racer-lab@0.1.0 test:browser
+> node stages/01-no-traffic/tests/browser.cjs
+
+{
+  "renderedVsHeadless": [
+    {
+      "seed": 11,
+      "decisions": 1143,
+      "elapsed": 114.26666666666667,
+      "frames": 6856,
+      "progress": 1.0000586626895351,
+      "offroad": 0.11666666666666667,
+      "collisions": 0,
+      "length": 1341000,
+      "maxSpeed": 12000,
+      "completed": true,
+      "position": 78.66666666674428,
+      "playerX": -0.04941999999999457,
+      "speed": 12000,
+      "lastAction": 6
+    },
+    {
+      "seed": 12,
+      "decisions": 1143,
+      "elapsed": 114.26666666666667,
+      "frames": 6856,
+      "progress": 1.0000745712155108,
+      "offroad": 0,
+      "collisions": 0,
+      "length": 1341000,
+      "maxSpeed": 12000,
+      "completed": true,
+      "position": 100,
+      "playerX": 0.3000499999999982,
+      "speed": 12000,
+      "lastAction": 3
+    },
+    {
+      "seed": 13,
+      "decisions": 1143,
+      "elapsed": 114.26666666666667,
+      "frames": 6856,
+      "progress": 1.0000745712155108,
+      "offroad": 0,
+      "collisions": 0,
+      "length": 1341000,
+      "maxSpeed": 12000,
+      "completed": true,
+      "position": 100,
+      "playerX": 0.0893833333333373,
+      "speed": 12000,
+      "lastAction": 3
+    }
+  ],
+  "errors": []
+}

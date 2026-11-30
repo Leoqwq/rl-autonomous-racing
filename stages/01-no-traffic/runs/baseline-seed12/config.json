@@ -1,0 +1,17 @@
+{
+  "seed": 12,
+  "requested_steps": 3145728,
+  "environments": 16,
+  "network": [
+    64,
+    64
+  ],
+  "environment_seed": 777,
+  "n_steps": 256,
+  "batch_size": 256,
+  "n_epochs": 5,
+  "learning_rate": 0.0003,
+  "gamma": 0.995,
+  "gae_lambda": 0.95,
+  "ent_coef": 0.01
+}

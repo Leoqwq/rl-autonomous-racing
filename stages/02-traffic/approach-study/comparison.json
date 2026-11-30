@@ -1,0 +1,2768 @@
+{
+  "summary": {
+    "Rule controller": {
+      "clean_laps": 17,
+      "attempts": 30,
+      "traffic_failures": 13,
+      "roadside_failures": 0,
+      "timeouts": 0,
+      "median_clean_seconds": 116.4,
+      "mean_progress": 0.7240710929260505,
+      "max_progress": 1,
+      "throttle_coast_brake": [
+        14048,
+        11419,
+        66
+      ],
+      "final_second_before_traffic_contact": null
+    },
+    "PPO collision-only": {
+      "clean_laps": 0,
+      "attempts": 30,
+      "traffic_failures": 29,
+      "roadside_failures": 1,
+      "timeouts": 0,
+      "median_clean_seconds": null,
+      "mean_progress": 0.14679294068027263,
+      "max_progress": 0.6915321606055534,
+      "throttle_coast_brake": [
+        5609,
+        90,
+        0
+      ],
+      "final_second_before_traffic_contact": [
+        289,
+        1,
+        0
+      ]
+    },
+    "PPO with approach cost": {
+      "clean_laps": 0,
+      "attempts": 30,
+      "traffic_failures": 30,
+      "roadside_failures": 0,
+      "timeouts": 0,
+      "median_clean_seconds": null,
+      "mean_progress": 0.17746006052076999,
+      "max_progress": 0.8921043411168817,
+      "throttle_coast_brake": [
+        6577,
+        158,
+        0
+      ],
+      "final_second_before_traffic_contact": [
+        290,
+        10,
+        0
+      ]
+    }
+  },
+  "scenarios": {
+    "Rule controller": [
+      {
+        "seed": 5200001,
+        "elapsed": 116.25,
+        "frames": 6975,
+        "progress": 1.000096445438725,
+        "offroad": 2.0833333333333335,
+        "collisions": 0,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": true,
+        "position": 129.3333333299961,
+        "playerX": 0.08977085668514581,
+        "speed": 11880,
+        "lastAction": 3,
+        "trafficCollisionSteps": 0,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          633,
+          530,
+          0
+        ],
+        "scenario_seed": 5200001,
+        "timeout": false,
+        "action_counts": [
+          633,
+          530,
+          0
+        ]
+      },
+      {
+        "seed": 5200002,
+        "elapsed": 22.516666666666666,
+        "frames": 1351,
+        "progress": 0.1773557982696307,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 237834.12547957475,
+        "playerX": -0.10470093723128704,
+        "speed": 1411.1569108320234,
+        "lastAction": 0,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          138,
+          88,
+          0
+        ],
+        "scenario_seed": 5200002,
+        "timeout": false,
+        "action_counts": [
+          138,
+          88,
+          0
+        ]
+      },
+      {
+        "seed": 5200003,
+        "elapsed": 115.85,
+        "frames": 6951,
+        "progress": 1.0001429281630625,
+        "offroad": 1.1166666666666667,
+        "collisions": 0,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": true,
+        "position": 191.66666666674428,
+        "playerX": 0.2243526568579726,
+        "speed": 11880,
+        "lastAction": 4,
+        "trafficCollisionSteps": 0,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          618,
+          541,
+          0
+        ],
+        "scenario_seed": 5200003,
+        "timeout": false,
+        "action_counts": [
+          618,
+          541,
+          0
+        ]
+      },
+      {
+        "seed": 5200004,
+        "elapsed": 65.68333333333334,
+        "frames": 3941,
+        "progress": 0.5562425327019935,
+        "offroad": 0.9833333333333333,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 745921.2363533733,
+        "playerX": 0.06632309519158955,
+        "speed": 5584.084083481187,
+        "lastAction": 0,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          366,
+          291,
+          0
+        ],
+        "scenario_seed": 5200004,
+        "timeout": false,
+        "action_counts": [
+          366,
+          291,
+          0
+        ]
+      },
+      {
+        "seed": 5200005,
+        "elapsed": 115.86666666666666,
+        "frames": 6952,
+        "progress": 1.0000758140691026,
+        "offroad": 1.1166666666666667,
+        "collisions": 0,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": true,
+        "position": 101.66666666674428,
+        "playerX": 0.028610921352061332,
+        "speed": 11840,
+        "lastAction": 4,
+        "trafficCollisionSteps": 0,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          620,
+          538,
+          1
+        ],
+        "scenario_seed": 5200005,
+        "timeout": false,
+        "action_counts": [
+          620,
+          538,
+          1
+        ]
+      },
+      {
+        "seed": 5200006,
+        "elapsed": 115.9,
+        "frames": 6954,
+        "progress": 1.0000198856574696,
+        "offroad": 1.15,
+        "collisions": 0,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": true,
+        "position": 26.666666666744277,
+        "playerX": 0.07221499713481358,
+        "speed": 12000,
+        "lastAction": 3,
+        "trafficCollisionSteps": 0,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          623,
+          534,
+          2
+        ],
+        "scenario_seed": 5200006,
+        "timeout": false,
+        "action_counts": [
+          623,
+          534,
+          2
+        ]
+      },
+      {
+        "seed": 5200007,
+        "elapsed": 117.18333333333334,
+        "frames": 7031,
+        "progress": 1.0001046482724316,
+        "offroad": 2.4166666666666665,
+        "collisions": 0,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": true,
+        "position": 140.33333333092742,
+        "playerX": 0.029796642181380145,
+        "speed": 11800,
+        "lastAction": 4,
+        "trafficCollisionSteps": 0,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          651,
+          516,
+          5
+        ],
+        "scenario_seed": 5200007,
+        "timeout": false,
+        "action_counts": [
+          651,
+          516,
+          5
+        ]
+      },
+      {
+        "seed": 5200008,
+        "elapsed": 44.36666666666667,
+        "frames": 2662,
+        "progress": 0.3703651109903573,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 496659.61383806914,
+        "playerX": -0.7467667056139351,
+        "speed": 1817.0559277318714,
+        "lastAction": 6,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          247,
+          195,
+          2
+        ],
+        "scenario_seed": 5200008,
+        "timeout": false,
+        "action_counts": [
+          247,
+          195,
+          2
+        ]
+      },
+      {
+        "seed": 5200009,
+        "elapsed": 78.88333333333334,
+        "frames": 4733,
+        "progress": 0.6712384075325878,
+        "offroad": 0.9333333333333333,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 900130.7045012002,
+        "playerX": -0.287614421081414,
+        "speed": 1882.3070765172604,
+        "lastAction": 6,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          431,
+          358,
+          0
+        ],
+        "scenario_seed": 5200009,
+        "timeout": false,
+        "action_counts": [
+          431,
+          358,
+          0
+        ]
+      },
+      {
+        "seed": 5200010,
+        "elapsed": 15.783333333333333,
+        "frames": 947,
+        "progress": 0.11776603921194148,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 157924.25858321352,
+        "playerX": -0.4999107102949968,
+        "speed": 1229.827017893971,
+        "lastAction": 6,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          104,
+          54,
+          0
+        ],
+        "scenario_seed": 5200010,
+        "timeout": false,
+        "action_counts": [
+          104,
+          54,
+          0
+        ]
+      },
+      {
+        "seed": 5200011,
+        "elapsed": 116.71666666666667,
+        "frames": 7003,
+        "progress": 1.0001046482724334,
+        "offroad": 2.066666666666667,
+        "collisions": 0,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": true,
+        "position": 140.33333333325572,
+        "playerX": 0.05971858462853139,
+        "speed": 11800,
+        "lastAction": 3,
+        "trafficCollisionSteps": 0,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          641,
+          524,
+          3
+        ],
+        "scenario_seed": 5200011,
+        "timeout": false,
+        "action_counts": [
+          641,
+          524,
+          3
+        ]
+      },
+      {
+        "seed": 5200012,
+        "elapsed": 116.25,
+        "frames": 6975,
+        "progress": 1.0001362167536663,
+        "offroad": 1.95,
+        "collisions": 0,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": true,
+        "position": 182.66666666651145,
+        "playerX": -0.5752635409120993,
+        "speed": 11880,
+        "lastAction": 3,
+        "trafficCollisionSteps": 0,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          635,
+          526,
+          2
+        ],
+        "scenario_seed": 5200012,
+        "timeout": false,
+        "action_counts": [
+          635,
+          526,
+          2
+        ]
+      },
+      {
+        "seed": 5200013,
+        "elapsed": 116.91666666666667,
+        "frames": 7015,
+        "progress": 1.0000017399950278,
+        "offroad": 1.7166666666666666,
+        "collisions": 0,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": true,
+        "position": 2.3333333323244005,
+        "playerX": -0.8675209486601365,
+        "speed": 11960,
+        "lastAction": 4,
+        "trafficCollisionSteps": 0,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          641,
+          524,
+          5
+        ],
+        "scenario_seed": 5200013,
+        "timeout": false,
+        "action_counts": [
+          641,
+          524,
+          5
+        ]
+      },
+      {
+        "seed": 5200014,
+        "elapsed": 23.133333333333333,
+        "frames": 1388,
+        "progress": 0.1827382255751874,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 245051.9604963263,
+        "playerX": 0.3717883565733937,
+        "speed": 1553.1037257467149,
+        "lastAction": 0,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          141,
+          91,
+          0
+        ],
+        "scenario_seed": 5200014,
+        "timeout": false,
+        "action_counts": [
+          141,
+          91,
+          0
+        ]
+      },
+      {
+        "seed": 5200015,
+        "elapsed": 35.35,
+        "frames": 2121,
+        "progress": 0.2910296345387752,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 390270.7399164975,
+        "playerX": -0.6048402633598454,
+        "speed": 1574.0673007431405,
+        "lastAction": 6,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          202,
+          152,
+          0
+        ],
+        "scenario_seed": 5200015,
+        "timeout": false,
+        "action_counts": [
+          202,
+          152,
+          0
+        ]
+      },
+      {
+        "seed": 5200016,
+        "elapsed": 116.66666666666667,
+        "frames": 7000,
+        "progress": 1.0001431767337807,
+        "offroad": 0,
+        "collisions": 0,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": true,
+        "position": 192,
+        "playerX": 0.04584016414292948,
+        "speed": 11840,
+        "lastAction": 4,
+        "trafficCollisionSteps": 0,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          624,
+          535,
+          8
+        ],
+        "scenario_seed": 5200016,
+        "timeout": false,
+        "action_counts": [
+          624,
+          535,
+          8
+        ]
+      },
+      {
+        "seed": 5200017,
+        "elapsed": 116.98333333333333,
+        "frames": 7019,
+        "progress": 1.0000380313199153,
+        "offroad": 2.7,
+        "collisions": 0,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": true,
+        "position": 51.00000000628643,
+        "playerX": 0.08377221436912118,
+        "speed": 11960,
+        "lastAction": 3,
+        "trafficCollisionSteps": 0,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          652,
+          514,
+          4
+        ],
+        "scenario_seed": 5200017,
+        "timeout": false,
+        "action_counts": [
+          652,
+          514,
+          4
+        ]
+      },
+      {
+        "seed": 5200018,
+        "elapsed": 115.85,
+        "frames": 6951,
+        "progress": 1.0001429281630625,
+        "offroad": 1.1166666666666667,
+        "collisions": 0,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": true,
+        "position": 191.66666666674428,
+        "playerX": -0.7633140098086946,
+        "speed": 11880,
+        "lastAction": 4,
+        "trafficCollisionSteps": 0,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          618,
+          541,
+          0
+        ],
+        "scenario_seed": 5200018,
+        "timeout": false,
+        "action_counts": [
+          618,
+          541,
+          0
+        ]
+      },
+      {
+        "seed": 5200019,
+        "elapsed": 15.5,
+        "frames": 930,
+        "progress": 0.11518783106760357,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 154466.8814616564,
+        "playerX": 0.5217991248782275,
+        "speed": 1202.9168274068486,
+        "lastAction": 7,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          102,
+          53,
+          0
+        ],
+        "scenario_seed": 5200019,
+        "timeout": false,
+        "action_counts": [
+          102,
+          53,
+          0
+        ]
+      },
+      {
+        "seed": 5200020,
+        "elapsed": 116.4,
+        "frames": 6984,
+        "progress": 1.000072831220482,
+        "offroad": 1.1166666666666667,
+        "collisions": 0,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": true,
+        "position": 97.66666666651145,
+        "playerX": -0.2186082385978618,
+        "speed": 12000,
+        "lastAction": 3,
+        "trafficCollisionSteps": 0,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          629,
+          531,
+          4
+        ],
+        "scenario_seed": 5200020,
+        "timeout": false,
+        "action_counts": [
+          629,
+          531,
+          4
+        ]
+      },
+      {
+        "seed": 5200021,
+        "elapsed": 69.98333333333333,
+        "frames": 4199,
+        "progress": 0.5915965268426377,
+        "offroad": 1.65,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 793330.9424959773,
+        "playerX": 0.6395860709816097,
+        "speed": 1490.909188631047,
+        "lastAction": 1,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          395,
+          305,
+          0
+        ],
+        "scenario_seed": 5200021,
+        "timeout": false,
+        "action_counts": [
+          395,
+          305,
+          0
+        ]
+      },
+      {
+        "seed": 5200022,
+        "elapsed": 116.8,
+        "frames": 7008,
+        "progress": 1.000092468307232,
+        "offroad": 2,
+        "collisions": 0,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": true,
+        "position": 123.99999999813735,
+        "playerX": -0.76556861430664,
+        "speed": 12000,
+        "lastAction": 3,
+        "trafficCollisionSteps": 0,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          644,
+          519,
+          5
+        ],
+        "scenario_seed": 5200022,
+        "timeout": false,
+        "action_counts": [
+          644,
+          519,
+          5
+        ]
+      },
+      {
+        "seed": 5200023,
+        "elapsed": 68.93333333333334,
+        "frames": 4136,
+        "progress": 0.5830430646475705,
+        "offroad": 1.6166666666666667,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 781860.7496923921,
+        "playerX": 0.056283928423541914,
+        "speed": 1747.4665975552668,
+        "lastAction": 1,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          392,
+          297,
+          1
+        ],
+        "scenario_seed": 5200023,
+        "timeout": false,
+        "action_counts": [
+          392,
+          297,
+          1
+        ]
+      },
+      {
+        "seed": 5200024,
+        "elapsed": 116.4,
+        "frames": 6984,
+        "progress": 1.0001389510315697,
+        "offroad": 1.85,
+        "collisions": 0,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": true,
+        "position": 186.33333333488554,
+        "playerX": -0.2575776198621358,
+        "speed": 11920,
+        "lastAction": 3,
+        "trafficCollisionSteps": 0,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          630,
+          534,
+          0
+        ],
+        "scenario_seed": 5200024,
+        "timeout": false,
+        "action_counts": [
+          630,
+          534,
+          0
+        ]
+      },
+      {
+        "seed": 5200025,
+        "elapsed": 117.63333333333334,
+        "frames": 7058,
+        "progress": 1.0000238627889626,
+        "offroad": 1.4166666666666667,
+        "collisions": 0,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": true,
+        "position": 31.999999998835847,
+        "playerX": 0.03211932717911493,
+        "speed": 11920,
+        "lastAction": 4,
+        "trafficCollisionSteps": 0,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          645,
+          525,
+          7
+        ],
+        "scenario_seed": 5200025,
+        "timeout": false,
+        "action_counts": [
+          645,
+          525,
+          7
+        ]
+      },
+      {
+        "seed": 5200026,
+        "elapsed": 15.533333333333333,
+        "frames": 932,
+        "progress": 0.1155412145238538,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 154940.76867648793,
+        "playerX": -0.38502286941454633,
+        "speed": 3035.7712660466627,
+        "lastAction": 6,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          103,
+          53,
+          0
+        ],
+        "scenario_seed": 5200026,
+        "timeout": false,
+        "action_counts": [
+          103,
+          53,
+          0
+        ]
+      },
+      {
+        "seed": 5200027,
+        "elapsed": 45.65,
+        "frames": 2739,
+        "progress": 0.36303657672699086,
+        "offroad": 0.6,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 486832.0493908947,
+        "playerX": -0.3841245471562143,
+        "speed": 1033.2508769826863,
+        "lastAction": 6,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          269,
+          184,
+          4
+        ],
+        "scenario_seed": 5200027,
+        "timeout": false,
+        "action_counts": [
+          269,
+          184,
+          4
+        ]
+      },
+      {
+        "seed": 5200028,
+        "elapsed": 70.05,
+        "frames": 4203,
+        "progress": 0.5869918251523849,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 787156.0375293482,
+        "playerX": -0.141187782631966,
+        "speed": 2035.3160668817861,
+        "lastAction": 1,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          389,
+          305,
+          7
+        ],
+        "scenario_seed": 5200028,
+        "timeout": false,
+        "action_counts": [
+          389,
+          305,
+          7
+        ]
+      },
+      {
+        "seed": 5200029,
+        "elapsed": 116.85,
+        "frames": 7011,
+        "progress": 1.0001329853343262,
+        "offroad": 0.8333333333333334,
+        "collisions": 0,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": true,
+        "position": 178.33333333139308,
+        "playerX": 0.7616887997679983,
+        "speed": 11880,
+        "lastAction": 3,
+        "trafficCollisionSteps": 0,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          632,
+          531,
+          6
+        ],
+        "scenario_seed": 5200029,
+        "timeout": false,
+        "action_counts": [
+          632,
+          531,
+          6
+        ]
+      },
+      {
+        "seed": 5200030,
+        "elapsed": 116.26666666666667,
+        "frames": 6976,
+        "progress": 1.0001411881680364,
+        "offroad": 2.1,
+        "collisions": 0,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": true,
+        "position": 189.33333333674818,
+        "playerX": 0.08466699384268438,
+        "speed": 11920,
+        "lastAction": 3,
+        "trafficCollisionSteps": 0,
+        "roadsideCollisionSteps": 0,
+        "truncated": false,
+        "actionCounts": [
+          633,
+          530,
+          0
+        ],
+        "scenario_seed": 5200030,
+        "timeout": false,
+        "action_counts": [
+          633,
+          530,
+          0
+        ]
+      }
+    ],
+    "PPO collision-only": [
+      {
+        "scenario_seed": 5200001,
+        "timeout": false,
+        "action_counts": [
+          143,
+          1,
+          0
+        ],
+        "pre_collision_action_counts": [
+          9,
+          1,
+          0
+        ],
+        "elapsed": 14.383333333333333,
+        "frames": 863,
+        "progress": 0.10613105777793103,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 142321.7484802055,
+        "playerX": 0.09366410062222251,
+        "speed": 1236.2569973788425,
+        "lastAction": 7,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200002,
+        "timeout": false,
+        "action_counts": [
+          51,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 5.083333333333333,
+        "frames": 305,
+        "progress": 0.022845632007056894,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 30635.992521463293,
+        "playerX": 0.12533333333333332,
+        "speed": 1494.7984814533054,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200003,
+        "timeout": false,
+        "action_counts": [
+          207,
+          4,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 21.066666666666666,
+        "frames": 1264,
+        "progress": 0.16562687847505214,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 222105.6440350449,
+        "playerX": -0.03812981872718484,
+        "speed": 1143.7034942008543,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200004,
+        "timeout": false,
+        "action_counts": [
+          59,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 5.85,
+        "frames": 351,
+        "progress": 0.029797240778460812,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 39958.09988391595,
+        "playerX": 0.06999999999999999,
+        "speed": 2951.546010109962,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200005,
+        "timeout": false,
+        "action_counts": [
+          312,
+          6,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 31.783333333333335,
+        "frames": 1907,
+        "progress": 0.26156481449900815,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 350758.4162431699,
+        "playerX": -0.04546475733333232,
+        "speed": 1357.7397522228678,
+        "lastAction": 6,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200006,
+        "timeout": false,
+        "action_counts": [
+          350,
+          8,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 35.71666666666667,
+        "frames": 2143,
+        "progress": 0.2963068177505906,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 397347.442603542,
+        "playerX": 0.0018682851273968647,
+        "speed": 1787.0124545807353,
+        "lastAction": 0,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200007,
+        "timeout": false,
+        "action_counts": [
+          26,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 2.55,
+        "frames": 153,
+        "progress": 0.005638255308592632,
+        "offroad": 0.016666666666666666,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 7560.90036882272,
+        "playerX": 1.0080000000000002,
+        "speed": 2400,
+        "lastAction": 6,
+        "trafficCollisionSteps": 0,
+        "roadsideCollisionSteps": 1,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200008,
+        "timeout": false,
+        "action_counts": [
+          126,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 12.516666666666667,
+        "frames": 751,
+        "progress": 0.08942423579145087,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 119917.90019633561,
+        "playerX": 0.07006666666666662,
+        "speed": 3337.175615981817,
+        "lastAction": 0,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200009,
+        "timeout": false,
+        "action_counts": [
+          784,
+          19,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 80.3,
+        "frames": 4818,
+        "progress": 0.6915321606055534,
+        "offroad": 0.95,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 927344.6273720472,
+        "playerX": -0.1701668867871757,
+        "speed": 1203.624452782779,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200010,
+        "timeout": false,
+        "action_counts": [
+          97,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 9.683333333333334,
+        "frames": 581,
+        "progress": 0.06404260855685556,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 85881.13807474331,
+        "playerX": 0.10478017434899271,
+        "speed": 3141.3716515552255,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200011,
+        "timeout": false,
+        "action_counts": [
+          315,
+          7,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 32.166666666666664,
+        "frames": 1930,
+        "progress": 0.2648223426606287,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 355126.7615079031,
+        "playerX": -0.009508763555555452,
+        "speed": 4831.444777312068,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200012,
+        "timeout": false,
+        "action_counts": [
+          82,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 8.183333333333334,
+        "frames": 491,
+        "progress": 0.05065983120985949,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 67934.83365242158,
+        "playerX": 0.07053333333333316,
+        "speed": 1977.2299998574526,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200013,
+        "timeout": false,
+        "action_counts": [
+          55,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 5.466666666666667,
+        "frames": 328,
+        "progress": 0.026293620024792717,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 35259.74445324703,
+        "playerX": 0.3433333333333334,
+        "speed": 2606.2014238279335,
+        "lastAction": 0,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200014,
+        "timeout": false,
+        "action_counts": [
+          422,
+          13,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 43.5,
+        "frames": 2610,
+        "progress": 0.3658047702935515,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 490544.1969636526,
+        "playerX": -0.7416670892666672,
+        "speed": 1919.0490544441643,
+        "lastAction": 6,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200015,
+        "timeout": false,
+        "action_counts": [
+          85,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 8.433333333333334,
+        "frames": 506,
+        "progress": 0.0528840409337281,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 70917.49889212938,
+        "playerX": 0.08320000000000005,
+        "speed": 1108.5638458556546,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200016,
+        "timeout": false,
+        "action_counts": [
+          213,
+          5,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 21.75,
+        "frames": 1305,
+        "progress": 0.17154218480335306,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 230038.06982129646,
+        "playerX": 0.0626820574222218,
+        "speed": 1054.9304785906345,
+        "lastAction": 0,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200017,
+        "timeout": false,
+        "action_counts": [
+          273,
+          4,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 27.616666666666667,
+        "frames": 1657,
+        "progress": 0.2244269340719403,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 300956.51859047194,
+        "playerX": 0.02524288515555567,
+        "speed": 3465.2726728494645,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200018,
+        "timeout": false,
+        "action_counts": [
+          99,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 9.816666666666666,
+        "frames": 589,
+        "progress": 0.06524596194258818,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 87494.83496501074,
+        "playerX": 0.20178017434899273,
+        "speed": 1204.6225122304586,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200019,
+        "timeout": false,
+        "action_counts": [
+          151,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 15.05,
+        "frames": 903,
+        "progress": 0.11210631510770125,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 150334.56855942737,
+        "playerX": -0.15340000000000034,
+        "speed": 4858.9020797676485,
+        "lastAction": 6,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200020,
+        "timeout": false,
+        "action_counts": [
+          104,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 10.4,
+        "frames": 624,
+        "progress": 0.07045589525942868,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 94481.35554289386,
+        "playerX": 0.19999999999999998,
+        "speed": 1097.1556053335432,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200021,
+        "timeout": false,
+        "action_counts": [
+          155,
+          3,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 15.733333333333333,
+        "frames": 944,
+        "progress": 0.11805895343722225,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 158317.05655931504,
+        "playerX": -0.07824542524085476,
+        "speed": 5443.397164427885,
+        "lastAction": 6,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200022,
+        "timeout": false,
+        "action_counts": [
+          230,
+          5,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 23.466666666666665,
+        "frames": 1408,
+        "progress": 0.18697782811946195,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 250737.26750819848,
+        "playerX": 0.2232040184239183,
+        "speed": 3023.429433278088,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200023,
+        "timeout": false,
+        "action_counts": [
+          113,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 11.25,
+        "frames": 675,
+        "progress": 0.07810413999361417,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 104737.65173143659,
+        "playerX": 0.20004000000000002,
+        "speed": 4022.8640943500022,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200024,
+        "timeout": false,
+        "action_counts": [
+          480,
+          15,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 49.416666666666664,
+        "frames": 2965,
+        "progress": 0.4148350812559722,
+        "offroad": 1.0166666666666666,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 556293.8439642587,
+        "playerX": -0.056528831153585014,
+        "speed": 1101.9197574327818,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200025,
+        "timeout": false,
+        "action_counts": [
+          81,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 8.083333333333334,
+        "frames": 485,
+        "progress": 0.04973543223040846,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 66695.21462097774,
+        "playerX": 0.07053333333333316,
+        "speed": 1456.9902201777938,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200026,
+        "timeout": false,
+        "action_counts": [
+          65,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 6.45,
+        "frames": 387,
+        "progress": 0.03511755629280092,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 47092.64298864603,
+        "playerX": 0.09285333333333336,
+        "speed": 2130.338528451967,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200027,
+        "timeout": false,
+        "action_counts": [
+          115,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 11.433333333333334,
+        "frames": 686,
+        "progress": 0.0796926398278722,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 106867.83000917661,
+        "playerX": 0.23555199999999987,
+        "speed": 1415.9373933408112,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200028,
+        "timeout": false,
+        "action_counts": [
+          69,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 6.866666666666666,
+        "frames": 412,
+        "progress": 0.038890334532933765,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 52151.93860866418,
+        "playerX": 0.27653333333333335,
+        "speed": 1475.9527740980006,
+        "lastAction": 6,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200029,
+        "timeout": false,
+        "action_counts": [
+          140,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 13.983333333333333,
+        "frames": 839,
+        "progress": 0.10254048422591149,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 137506.7893469473,
+        "playerX": 0.1927973333333333,
+        "speed": 2595.6237697876354,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200030,
+        "timeout": false,
+        "action_counts": [
+          207,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 20.7,
+        "frames": 1242,
+        "progress": 0.16268417263385745,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 218159.47550200284,
+        "playerX": 0.01137046027667871,
+        "speed": 3683.6041037357368,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      }
+    ],
+    "PPO with approach cost": [
+      {
+        "scenario_seed": 5200001,
+        "timeout": false,
+        "action_counts": [
+          142,
+          2,
+          0
+        ],
+        "pre_collision_action_counts": [
+          8,
+          2,
+          0
+        ],
+        "elapsed": 14.383333333333333,
+        "frames": 863,
+        "progress": 0.10613105777793103,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 142321.7484802055,
+        "playerX": 0.06935051857777824,
+        "speed": 1261.9232326185415,
+        "lastAction": 7,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200002,
+        "timeout": false,
+        "action_counts": [
+          51,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 5.083333333333333,
+        "frames": 305,
+        "progress": 0.022845632007056894,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 30635.992521463293,
+        "playerX": 0.007333333333333334,
+        "speed": 1494.7984814533054,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200003,
+        "timeout": false,
+        "action_counts": [
+          199,
+          8,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 20.633333333333333,
+        "frames": 1238,
+        "progress": 0.1616241259928461,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 216737.9529564066,
+        "playerX": -0.5097563466918789,
+        "speed": 1496.9120895053009,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200004,
+        "timeout": false,
+        "action_counts": [
+          999,
+          26,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 102.5,
+        "frames": 6150,
+        "progress": 0.8921043411168817,
+        "offroad": 0.5166666666666667,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 1196311.9214377385,
+        "playerX": 0.1943323743058044,
+        "speed": 3752.838913681433,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200005,
+        "timeout": false,
+        "action_counts": [
+          308,
+          11,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 31.833333333333332,
+        "frames": 1910,
+        "progress": 0.2617155663789636,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 350960.5745141902,
+        "playerX": -0.23399720666666599,
+        "speed": 1357.7397522228678,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200006,
+        "timeout": false,
+        "action_counts": [
+          98,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 9.783333333333333,
+        "frames": 587,
+        "progress": 0.06495671626218112,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 87106.95650758488,
+        "playerX": -0.027871862791606652,
+        "speed": 2038.4968210640318,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200007,
+        "timeout": false,
+        "action_counts": [
+          443,
+          12,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 45.45,
+        "frames": 2727,
+        "progress": 0.3832567227643394,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 513947.26522697916,
+        "playerX": -0.8365297025134886,
+        "speed": 1715.005031601293,
+        "lastAction": 6,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200008,
+        "timeout": false,
+        "action_counts": [
+          126,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 12.516666666666667,
+        "frames": 751,
+        "progress": 0.08942423579145087,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 119917.90019633561,
+        "playerX": -0.1299333333333334,
+        "speed": 3337.175615981817,
+        "lastAction": 0,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200009,
+        "timeout": false,
+        "action_counts": [
+          129,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 12.85,
+        "frames": 771,
+        "progress": 0.0924347096567625,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 123954.9456497185,
+        "playerX": -0.06293333333333313,
+        "speed": 1086.903414997217,
+        "lastAction": 0,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200010,
+        "timeout": false,
+        "action_counts": [
+          134,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 13.35,
+        "frames": 801,
+        "progress": 0.09690857649687078,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 129954.40108230371,
+        "playerX": 0.1737475290920766,
+        "speed": 2334.6397387775473,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200011,
+        "timeout": false,
+        "action_counts": [
+          456,
+          13,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 46.85,
+        "frames": 2811,
+        "progress": 0.3923234738019299,
+        "offroad": 1.0333333333333334,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 526105.778368388,
+        "playerX": -0.06607817995271324,
+        "speed": 5669.628758692244,
+        "lastAction": 6,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200012,
+        "timeout": false,
+        "action_counts": [
+          274,
+          12,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 28.516666666666666,
+        "frames": 1711,
+        "progress": 0.23181197505114115,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 310859.8585435803,
+        "playerX": -0.16604965404444538,
+        "speed": 2386.1459068508134,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200013,
+        "timeout": false,
+        "action_counts": [
+          54,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 5.383333333333334,
+        "frames": 323,
+        "progress": 0.025616171905119615,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 34351.286524765404,
+        "playerX": 0.14266666666666666,
+        "speed": 4568.8314909888895,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200014,
+        "timeout": false,
+        "action_counts": [
+          423,
+          12,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 43.416666666666664,
+        "frames": 2605,
+        "progress": 0.3655060627037229,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 490143.6300856924,
+        "playerX": -0.6648974803719584,
+        "speed": 1919.0490544441643,
+        "lastAction": 6,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200015,
+        "timeout": false,
+        "action_counts": [
+          85,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 8.433333333333334,
+        "frames": 506,
+        "progress": 0.0528840409337281,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 70917.49889212938,
+        "playerX": 0.08319999999999976,
+        "speed": 1108.5638458556546,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200016,
+        "timeout": false,
+        "action_counts": [
+          212,
+          6,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 21.75,
+        "frames": 1305,
+        "progress": 0.17154218480335306,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 230038.06982129646,
+        "playerX": 0.04951134613333263,
+        "speed": 1054.9304785906345,
+        "lastAction": 0,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200017,
+        "timeout": false,
+        "action_counts": [
+          163,
+          3,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 16.516666666666666,
+        "frames": 991,
+        "progress": 0.12507700857041348,
+        "offroad": 0.1,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 167728.2684929245,
+        "playerX": -0.012647533862704547,
+        "speed": 2413.736356197473,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200018,
+        "timeout": false,
+        "action_counts": [
+          99,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 9.816666666666666,
+        "frames": 589,
+        "progress": 0.06524596194258818,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 87494.83496501074,
+        "playerX": -0.015219825651006855,
+        "speed": 1204.6225122304586,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200019,
+        "timeout": false,
+        "action_counts": [
+          148,
+          3,
+          0
+        ],
+        "pre_collision_action_counts": [
+          7,
+          3,
+          0
+        ],
+        "elapsed": 15.1,
+        "frames": 906,
+        "progress": 0.1123914980486791,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 150716.99888327866,
+        "playerX": -0.33726133226666666,
+        "speed": 4858.9020797676485,
+        "lastAction": 6,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200020,
+        "timeout": false,
+        "action_counts": [
+          104,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 10.4,
+        "frames": 624,
+        "progress": 0.07045589525942868,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 94481.35554289386,
+        "playerX": -3.248811809852814e-16,
+        "speed": 1097.1556053335432,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200021,
+        "timeout": false,
+        "action_counts": [
+          124,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 12.383333333333333,
+        "frames": 743,
+        "progress": 0.08823996431455168,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 118329.7921458138,
+        "playerX": -0.02326666666666657,
+        "speed": 1162.9575406838287,
+        "lastAction": 0,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200022,
+        "timeout": false,
+        "action_counts": [
+          678,
+          24,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 70.18333333333334,
+        "frames": 4211,
+        "progress": 0.6029404188729824,
+        "offroad": 0.43333333333333335,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 808543.1017086694,
+        "playerX": 0.2457488906372696,
+        "speed": 2908.92931944947,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200023,
+        "timeout": false,
+        "action_counts": [
+          113,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 11.25,
+        "frames": 675,
+        "progress": 0.07810413999361417,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 104737.65173143659,
+        "playerX": 4.000000000028574e-05,
+        "speed": 4022.8640943500022,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200024,
+        "timeout": false,
+        "action_counts": [
+          165,
+          4,
+          0
+        ],
+        "pre_collision_action_counts": [
+          9,
+          1,
+          0
+        ],
+        "elapsed": 16.883333333333333,
+        "frames": 1013,
+        "progress": 0.12830701848378126,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 172059.71178675067,
+        "playerX": -0.035259030400000696,
+        "speed": 1471.9971488788717,
+        "lastAction": 7,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200025,
+        "timeout": false,
+        "action_counts": [
+          112,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 11.166666666666666,
+        "frames": 670,
+        "progress": 0.0773433681534603,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 103717.45669379026,
+        "playerX": -0.11599999999999984,
+        "speed": 1480.9971409298073,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200026,
+        "timeout": false,
+        "action_counts": [
+          65,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 6.45,
+        "frames": 387,
+        "progress": 0.03511755629280092,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 47092.64298864603,
+        "playerX": 0.09818666666666667,
+        "speed": 2130.338528451967,
+        "lastAction": 6,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200027,
+        "timeout": false,
+        "action_counts": [
+          231,
+          10,
+          0
+        ],
+        "pre_collision_action_counts": [
+          9,
+          1,
+          0
+        ],
+        "elapsed": 24.1,
+        "frames": 1446,
+        "progress": 0.19249045262253195,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 258129.69696681536,
+        "playerX": -0.6539726984888884,
+        "speed": 1387.1471993950504,
+        "lastAction": 7,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200028,
+        "timeout": false,
+        "action_counts": [
+          69,
+          0,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 6.866666666666666,
+        "frames": 412,
+        "progress": 0.038890334532933765,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 52151.93860866418,
+        "playerX": 0.27653333333333335,
+        "speed": 1475.9527740980006,
+        "lastAction": 6,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200029,
+        "timeout": false,
+        "action_counts": [
+          171,
+          6,
+          0
+        ],
+        "pre_collision_action_counts": [
+          7,
+          3,
+          0
+        ],
+        "elapsed": 17.65,
+        "frames": 1059,
+        "progress": 0.13501458556935297,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 181054.55924850234,
+        "playerX": 0.03261241777777793,
+        "speed": 2486.7488409839034,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      },
+      {
+        "scenario_seed": 5200030,
+        "timeout": false,
+        "action_counts": [
+          202,
+          6,
+          0
+        ],
+        "pre_collision_action_counts": [
+          10,
+          0,
+          0
+        ],
+        "elapsed": 20.783333333333335,
+        "frames": 1247,
+        "progress": 0.1630980195217021,
+        "offroad": 0,
+        "collisions": 1,
+        "length": 1341000,
+        "maxSpeed": 12000,
+        "completed": false,
+        "position": 218714.4441786025,
+        "playerX": 0.0421387683712668,
+        "speed": 3683.6041037357368,
+        "lastAction": 3,
+        "trafficCollisionSteps": 1,
+        "roadsideCollisionSteps": 0,
+        "TimeLimit.truncated": false,
+        "valid_lap_seconds": null
+      }
+    ]
+  }
+}

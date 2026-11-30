@@ -1,0 +1,6 @@
+driver,clean_finishes,attempts,attempts_with_contact,attempts_with_offroad,median_clean_lap_s,fastest_clean_lap_s
+Imitation policy,0,60,60,11,,
+Rule controller,33,60,27,43,116.28333333333333,115.63333333333334
+Rule controller + guard,60,60,0,0,118.49166666666667,116.01666666666667
+Imitation policy + guard,60,60,0,0,117.21666666666667,115.73333333333333
+Imitation steering + acceleration + guard,60,60,0,0,116.19166666666666,114.71666666666667

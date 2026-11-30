@@ -1,0 +1,19 @@
+{
+  "model": "results/baseline-training/final.zip",
+  "metrics": {
+    "elapsed": 240,
+    "frames": 14400,
+    "progress": 0.36089552600210495,
+    "offroad": 199.45,
+    "collisions": 11641,
+    "length": 1341000,
+    "maxSpeed": 12000,
+    "completed": false,
+    "position": 483960.90036882274,
+    "playerX": 1.2509839812992687,
+    "speed": 2400,
+    "lastAction": 6,
+    "TimeLimit.truncated": true,
+    "valid_lap_seconds": null
+  }
+}

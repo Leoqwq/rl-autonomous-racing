@@ -1,0 +1,8 @@
+{
+  "seconds": 3.0165,
+  "renderCallbacksPerSecond": 60.33482512846013,
+  "stateChangesPerSecond": 9.945300845350571,
+  "physicsStepsPerSecond": 59.671805072103425,
+  "decisionsPerSecond": 9.945300845350571,
+  "meanInferenceMs": 0.04333333571751912
+}

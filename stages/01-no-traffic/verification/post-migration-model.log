@@ -1,0 +1,16 @@
+{
+  "elapsed": 114.26666666666667,
+  "frames": 6856,
+  "progress": 1.0000745712155108,
+  "offroad": 0,
+  "collisions": 0,
+  "length": 1341000,
+  "maxSpeed": 12000,
+  "completed": true,
+  "position": 100,
+  "playerX": 0.3000499999999982,
+  "speed": 12000,
+  "lastAction": 3,
+  "TimeLimit.truncated": false,
+  "valid_lap_seconds": 114.26666666666667
+}

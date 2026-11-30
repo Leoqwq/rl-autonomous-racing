@@ -1,0 +1,18 @@
+{
+  "name": "rl-autonomous-racing",
+  "version": "0.1.0",
+  "private": true,
+  "description": "State-based PPO racing agent and shared browser/Node simulator",
+  "scripts": {
+    "test": "node --test stages/01-no-traffic/tests/*.test.cjs stages/02-traffic/traffic.test.cjs",
+    "test:browser": "node stages/01-no-traffic/tests/browser.cjs",
+    "test:frames": "node stages/01-no-traffic/tests/frame-rate.cjs",
+    "serve": "python3 tools/serve.py"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

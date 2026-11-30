@@ -1,0 +1,22 @@
+
+> engr501-racer-lab@0.1.0 test
+> node --test stages/01-no-traffic/tests/*.test.cjs
+
+✔ matches archived dynamics over varied actions and roadside collisions (17.951834ms)
+✔ reset returns identical state and removes episode/action history (2.642541ms)
+✔ timeout is truncation, never a successful short lap (3.329834ms)
+✔ reject invalid actions and reset positions without corrupting state (1.521083ms)
+✔ crossing coordinate zero does not count as a complete lap (1.192084ms)
+✔ individual physical frames match batched steps including partial terminal action (14.931ms)
+✔ frame stepping locks each decision and reset clears unfinished action (3.664833ms)
+✔ exported policy 11 matches PyTorch on every decision and full-lap state (18.130167ms)
+✔ exported policy 12 matches PyTorch on every decision and full-lap state (15.164625ms)
+✔ exported policy 13 matches PyTorch on every decision and full-lap state (12.11375ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 101.949333

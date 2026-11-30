@@ -1,0 +1,46 @@
+{
+  "seed": 21,
+  "steps": 2097152,
+  "traffic_count": 48,
+  "vector_envs": 16,
+  "training_seed_range": [
+    1,
+    1000000
+  ],
+  "validation_seeds": [
+    2000001,
+    2000002,
+    2000003,
+    2000004
+  ],
+  "test_seeds": [
+    3000001,
+    3000002,
+    3000003,
+    3000004,
+    3000005,
+    3000006,
+    3000007,
+    3000008,
+    3000009,
+    3000010,
+    3000011,
+    3000012,
+    3000013,
+    3000014,
+    3000015,
+    3000016,
+    3000017,
+    3000018,
+    3000019,
+    3000020
+  ],
+  "initialization": "stages/01-no-traffic/models/ppo-best-12.zip",
+  "n_steps": 256,
+  "batch_size": 256,
+  "n_epochs": 5,
+  "learning_rate": 0.00015,
+  "gamma": 0.995,
+  "gae_lambda": 0.95,
+  "ent_coef": 0.003
+}

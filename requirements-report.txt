@@ -1,0 +1,3 @@
+# Separate from the training stack; used for source-derived scientific figures.
+matplotlib==3.11.2
+pypdf==6.21.4

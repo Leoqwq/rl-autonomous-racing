@@ -1,0 +1,18 @@
+{
+  "scenario_seed": 3000001,
+  "decisions": 1218,
+  "elapsed": 121.73333333333333,
+  "frames": 7304,
+  "progress": 1.0000138257464306,
+  "offroad": 1.7333333333333334,
+  "collisions": 5,
+  "length": 1341000,
+  "maxSpeed": 12000,
+  "completed": true,
+  "position": 18.54032596340403,
+  "playerX": -0.03302648942996343,
+  "speed": 12000,
+  "lastAction": 3,
+  "trafficCollisionSteps": 5,
+  "roadsideCollisionSteps": 0
+}
