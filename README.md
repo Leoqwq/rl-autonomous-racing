@@ -1,6 +1,6 @@
 # Reinforcement Learning for Autonomous Racing
 
-An individual ENGR 501 project on state-based NPC control in an arcade racing game. The final driver uses learned steering to propose an action and checks that action against a simulated stop. The goal is a fast lap without traffic or roadside contact.
+An ENGR 501 self-defined project on state-based NPC control in an arcade racing game. The final driver uses learned steering to propose an action and checks that action against a simulated stop. The goal is a fast lap without traffic or roadside contact.
 
 ## Results
 
@@ -17,6 +17,10 @@ The final configuration completed **60 of 60** held-out traffic layouts with zer
 The stop check enabled clean completion with both rule and learned proposals. Among the guarded imitation variants, the acceleration proposal was faster in 52 of 60 paired layouts, with a median paired gain of 0.858 s. This result covers one fixed circuit and traffic density. The stop check uses the simulator's internal state.
 
 [Final results table](submission/evidence/results-table.md) · [Methods diagram](submission/evidence/methods-flow.png) · [Per-layout records](stages/02-traffic/clean-driving/evaluation.json)
+
+### PPO baseline on the same evaluation split
+
+On the same 60 traffic layouts, PPO finished 0/60 attempts when the first contact ended the lap. When allowed to continue after contact, the same policy finished 60/60 laps with contact on every lap and a median lap time of 127.967 s. Empty-track PPO finished 60 repetitions of the fixed setup in 114.267 s each. [Evaluation protocol and per-attempt data](stages/02-traffic/evaluation/ppo-60-layouts/README.md)
 
 ## Run the demo
 
