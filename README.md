@@ -2,7 +2,7 @@
 
 An ENGR 501 self-defined project on state-based NPC control in an arcade racing game. The final driver uses learned steering to propose an action and checks that action against a simulated stop. The goal is a fast lap without traffic or roadside contact.
 
-[Final technical report (PDF)](submission/rl-autonomous-racing-report.pdf) · [Presentation video (YouTube)](https://youtu.be/xVsEC2QIP2E)
+[Final technical report (PDF)](submission/rl-autonomous-racing-report.pdf) · [Presentation video (YouTube)](https://www.youtube.com/watch?v=qNNzaocJNgM)
 
 ![Guarded imitation driving in JavaScript Racer with the Live decisions panel](submission/demo.png)
 
